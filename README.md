@@ -1,22 +1,10 @@
-# 个人主页与分类导航说明
+# Found Next 个人主页
 
-本目录采用纯静态多页面架构（无需构建工具），按内容类别分页面存放，避免单页信息过载，并针对**电脑端**与**手机端**进行了响应式适配（桌面端顶部悬浮胶囊导航，移动端底部固定 Tab 栏）：
+你好，我是 **Found Next**（`@FoundNext`），独立开发者与开源爱好者。
 
-- `index.html`：首页概览（个人名片、常用直达与四大分类入口）
-- `projects.html`：开源项目与工具（支持分类筛选与关键词搜索）
-- `repos.html`：软件库地址与镜像源（支持分类筛选与一键复制）
-- `community.html`：电报群、通知频道、联系方式与常用资源导航
-- `sponsor.html`：赞赏支持页面（微信/支付宝扫码、第三方赞助平台、加密货币地址一键复制、鸣谢墙）
-- `assets/style.css` & `assets/app.js`：所有页面共享的样式与交互脚本
+这个页面用于集中展示和分享我平时维护的内容，包括：
 
-## 快速修改指南
-
-1. **个人资料与链接**：替换各页面中的示例文案与链接：
-   - 昵称、`@your_handle`、邮箱 `you@example.com`
-   - 电报群链接 `https://t.me/your_group` 与频道链接 `https://t.me/your_channel`
-   - `GitHub`、`项目链接` 与 `软件库地址`
-2. **头像图片（可选）**：把头像图片放在同目录（如 `avatar.jpg`），并取消 `index.html` 中 `<div class="avatar">` 内 `<img>` 的注释即可。
-3. **收款二维码**：在同目录下新建 `images/` 文件夹，放入两张图片即可在 `sponsor.html` 自动显示：
-   - `images/wechat-qr.png`（微信收款码）
-   - `images/alipay-qr.png`（支付宝收款码）
-4. **明暗主题**：自动读取系统深浅色偏好，所有页面右上角均支持一键切换并跨页面记住用户选择。
+- **开源项目**：正在开发和维护的项目，如 [share_pages](https://github.com/awastme/share_pages) 与 [PicHub](https://github.com/awastme/PicHub)。
+- **软件发布与网盘**：常用软件与工具的发布仓库、蓝奏云及 Google 云盘下载通道。
+- **社区与交流**：Telegram 交流群（[@found_next](https://t.me/found_next)）、个人 Telegram（[@titanwins](https://t.me/titanwins)）、[Discord](https://discord.gg/vFsvkh6fV)、[Reddit](https://www.reddit.com/r/Vesper_Zeno)、[YouTube](https://www.youtube.com/@FoundNext) 与 [GitHub](https://github.com/awastme)。
+- **赞赏支持**：提供微信、支付宝、Ko-fi、PayPal 及多链加密货币支持方式。
