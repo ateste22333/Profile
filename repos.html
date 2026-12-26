@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>软件库与镜像源 | Found Next DevHub</title>
+  <meta name="description" content="常用包管理源、客户端软件订阅源、容器镜像仓库与备用下载通道。" />
+  <script>
+    (function () {
+      var t = localStorage.getItem("site-theme");
+      if (t !== "light" && t !== "dark") {
+        t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      }
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/style.css" />
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-dot"></span>
+        <span>Found Next / DevHub</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="projects.html">开源项目</a>
+        <a href="repos.html" class="active" aria-current="page">软件库</a>
+        <a href="community.html">社区资源</a>
+        <a href="sponsor.html" class="nav-sponsor">赞赏支持</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="切换明暗主题" title="切换主题"></button>
+      </div>
+    </header>
+
+    <div class="page-header">
+      <a class="breadcrumb" href="index.html">← 返回首页</a>
+      <div class="page-header-row">
+        <div>
+          <h1>软件库 &amp; 发布源</h1>
+          <p class="page-desc">代码仓库、安装包发布页、网盘下载及社群分发入口。</p>
+        </div>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="toolbar">
+        <div class="filter-bar" role="tablist" aria-label="软件库分类筛选">
+          <button class="filter-pill active" data-filter="all" type="button">全部</button>
+          <button class="filter-pill" data-filter="source" type="button">GitHub 发布</button>
+          <button class="filter-pill" data-filter="cloud" type="button">网盘下载</button>
+          <button class="filter-pill" data-filter="mirror" type="button">社群分发</button>
+        </div>
+      </div>
+
+      <div class="repo-list" data-filter-list>
+        <div class="repo-row" data-category="source">
+          <div class="repo-info">
+            <strong>软件发布仓库 (share_pages) <span class="badge">主发布库</span></strong>
+            <p>所有打包好的软件、工具、安装包与更新说明均托管于此仓库</p>
+          </div>
+          <div class="repo-url-box">
+            <code>https://github.com/awastme/share_pages</code>
+            <button class="copy-btn" type="button" data-copy="https://github.com/awastme/share_pages">复制</button>
+            <a class="mini-link" href="https://github.com/awastme/share_pages" target="_blank" rel="noopener noreferrer">打开</a>
+          </div>
+        </div>
+
+        <div class="repo-row" data-category="cloud">
+          <div class="repo-info">
+            <strong>蓝奏云网盘文件夹 <span class="badge">密码：bbj9</span></strong>
+            <p>国内高速直连下载，提取密码：<code>bbj9</code></p>
+          </div>
+          <div class="repo-url-box">
+            <code>https://yuandaima.lanzouq.com/b0j23dqva</code>
+            <button class="copy-btn" type="button" data-copy="bbj9">复制密码</button>
+            <button class="copy-btn" type="button" data-copy="https://yuandaima.lanzouq.com/b0j23dqva">复制链接</button>
+            <a class="mini-link" href="https://yuandaima.lanzouq.com/b0j23dqva" target="_blank" rel="noopener noreferrer">打开</a>
+          </div>
+        </div>
+
+        <div class="repo-row" data-category="cloud">
+          <div class="repo-info">
+            <strong>Google 云盘 (Google Drive) <span class="badge">海外镜像</span></strong>
+            <p>共享软件文件夹，适合海外网络或大体积文件下载</p>
+          </div>
+          <div class="repo-url-box">
+            <code>https://drive.google.com/drive/folders/1ADw-w47iVv1eBGu9jX9lcdwouDhBzaX8?usp=sharing</code>
+            <button class="copy-btn" type="button" data-copy="https://drive.google.com/drive/folders/1ADw-w47iVv1eBGu9jX9lcdwouDhBzaX8?usp=sharing">复制</button>
+            <a class="mini-link" href="https://drive.google.com/drive/folders/1ADw-w47iVv1eBGu9jX9lcdwouDhBzaX8?usp=sharing" target="_blank" rel="noopener noreferrer">打开</a>
+          </div>
+        </div>
+
+        <div class="repo-row" data-category="mirror">
+          <div class="repo-info">
+            <strong>Telegram 社群发布通知 <span class="badge">实时更新</span></strong>
+            <p>新版本发布、安装包更新及使用问题交流可在电报群内获取</p>
+          </div>
+          <div class="repo-url-box">
+            <code>https://t.me/found_next</code>
+            <button class="copy-btn" type="button" data-copy="https://t.me/found_next">复制</button>
+            <a class="mini-link" href="https://t.me/found_next" target="_blank" rel="noopener noreferrer">加入</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card empty-state" id="emptyState">
+        当前分类下暂无源地址。
+      </div>
+    </section>
+
+    <footer>
+      <p>© <span id="year"></span> Found Next · <a href="projects.html">开源项目</a> · <a href="sponsor.html">赞赏支持</a></p>
+    </footer>
+  </div>
+
+  <!-- 手机端底部导航栏 -->
+  <nav class="mobile-nav" aria-label="移动端底部导航">
+    <a href="index.html">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span>首页</span>
+    </a>
+    <a href="projects.html">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+      <span>项目</span>
+    </a>
+    <a href="repos.html" class="active" aria-current="page">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+      <span>软件库</span>
+    </a>
+    <a href="community.html">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <span>社区</span>
+    </a>
+    <a href="sponsor.html" class="nav-sponsor">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      <span>赞赏</span>
+    </a>
+  </nav>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">已复制到剪贴板</div>
+</body>
+</html>

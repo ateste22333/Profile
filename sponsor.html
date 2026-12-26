@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>赞赏支持 | Found Next DevHub</title>
+  <meta name="description" content="支持作者持续维护开源项目、软件库与服务器运行。" />
+  <script>
+    (function () {
+      var t = localStorage.getItem("site-theme");
+      if (t !== "light" && t !== "dark") {
+        t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      }
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/style.css" />
+  <script src="assets/app.js" defer></script>
+</head>
+<body class="theme-warm">
+  <div class="container">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-dot"></span>
+        <span>Found Next / DevHub</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="projects.html">开源项目</a>
+        <a href="repos.html">软件库</a>
+        <a href="community.html">社区资源</a>
+        <a href="sponsor.html" class="nav-sponsor active" aria-current="page">赞赏支持</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="切换明暗主题" title="切换主题"></button>
+      </div>
+    </header>
+
+    <section class="hero-center">
+      <div class="heart-badge">♥ 赞赏与支持</div>
+      <h1>感谢你的认可与鼓励</h1>
+      <p>
+        如果你觉得我写的软件、脚本或分享的资源对你有帮助，欢迎随心打赏。赞赏完全自愿，量力而行，也可以通过给项目点 Star 或在电报群里帮忙解答问题来支持我。
+      </p>
+    </section>
+
+    <div class="tabs-wrap">
+      <div class="tabs" role="tablist" aria-label="赞赏方式切换">
+        <button class="tab-btn active" data-tab="qr" type="button" role="tab" aria-selected="true">微信 / 支付宝扫码</button>
+        <button class="tab-btn" data-tab="platform" type="button" role="tab" aria-selected="false">第三方赞助平台</button>
+        <button class="tab-btn" data-tab="crypto" type="button" role="tab" aria-selected="false">加密货币 (EVM / Tron / Solana)</button>
+      </div>
+    </div>
+
+    <!-- 扫码赞赏 -->
+    <section class="panel active" id="panel-qr">
+      <div class="qr-grid">
+        <div class="card qr-card">
+          <div class="qr-title"><span class="dot-wechat"></span>微信赞赏</div>
+          <div class="qr-box">
+            <img src="https://cdn.jsdelivr.net/gh/awastme/assets_info@main/pay_with/2026-12-26/2d75ff8bf8a343f6caa6d46c4939a3120700f8cdd6c851ed57905ba61018d02b.webp" alt="微信收款码" onerror="this.parentElement.classList.add('missing')" />
+            <div class="qr-placeholder">
+              <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM20 14v3h-3M14 20h6"/></svg>
+              <span>微信收款码暂未配置</span>
+            </div>
+          </div>
+          <p class="qr-hint">打开微信扫一扫，金额随意，感谢支持</p>
+        </div>
+
+        <div class="card qr-card">
+          <div class="qr-title"><span class="dot-alipay"></span>支付宝赞赏</div>
+          <div class="qr-box">
+            <img src="https://cdn.jsdelivr.net/gh/awastme/assets_info@main/pay_with/2026-12-26/4161d5b86e1b9d6a5963a9d10cb87859c06e1f82799a58edf921590e96666d4a.webp" alt="支付宝收款码" onerror="this.parentElement.classList.add('missing')" />
+            <div class="qr-placeholder">
+              <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="#0284c7" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM20 14v3h-3M14 20h6"/></svg>
+              <span>支付宝收款码暂未配置</span>
+            </div>
+          </div>
+          <p class="qr-hint">打开支付宝扫一扫，感谢请喝一杯咖啡 ☕</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 第三方平台 -->
+    <section class="panel" id="panel-platform">
+      <div class="qr-grid">
+        <div class="card qr-card">
+          <div class="qr-title">Ko-fi</div>
+          <div class="qr-box">
+            <img src="https://cdn.jsdelivr.net/gh/awastme/assets_info@main/pay_with/2026-12-26/98b30b68c71d1d0769958cb83131ea5bd194d059f6fd97d7ff2bc747c1969939.webp" alt="Ko-fi 赞赏二维码" onerror="this.parentElement.classList.add('missing')" />
+            <div class="qr-placeholder">
+              <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM20 14v3h-3M14 20h6"/></svg>
+              <span>Ko-fi 二维码暂未配置</span>
+            </div>
+          </div>
+          <p class="qr-hint">支持银行卡 / PayPal 赞赏</p>
+          <div class="card-links" style="width:100%;justify-content:center;">
+            <a class="btn btn-primary" href="https://ko-fi.com/found_next" target="_blank" rel="noopener noreferrer">前往 Ko-fi ↗</a>
+            <button class="btn" type="button" data-copy="https://ko-fi.com/found_next">复制链接</button>
+          </div>
+        </div>
+
+        <div class="card qr-card">
+          <div class="qr-title">PayPal</div>
+          <div class="qr-box">
+            <img src="https://cdn.jsdelivr.net/gh/awastme/assets_info@main/pay_with/2026-12-26/8600dc3016c275e179e911ae6a04049d370b0717ce495cbebee9bbd951b6afa6.webp" alt="PayPal 赞赏二维码" onerror="this.parentElement.classList.add('missing')" />
+            <div class="qr-placeholder">
+              <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM20 14v3h-3M14 20h6"/></svg>
+              <span>PayPal 二维码暂未配置</span>
+            </div>
+          </div>
+          <p class="qr-hint">海外快速转账支持</p>
+          <div class="card-links" style="width:100%;justify-content:center;">
+            <a class="btn btn-primary" href="https://paypal.me/lumos9145" target="_blank" rel="noopener noreferrer">前往 PayPal ↗</a>
+            <button class="btn" type="button" data-copy="https://paypal.me/lumos9145">复制链接</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 加密货币 -->
+    <section class="panel" id="panel-crypto">
+      <div class="card">
+        <div class="crypto-list">
+          <div class="crypto-row">
+            <div class="crypto-meta">
+              <strong>EVM 网络通用地址</strong>
+              <div class="network-chips">
+                <span class="network-chip">Ethereum</span>
+                <span class="network-chip">Linea</span>
+                <span class="network-chip">Base</span>
+                <span class="network-chip">BNB Chain</span>
+                <span class="network-chip">Sei</span>
+                <span class="network-chip">Polygon</span>
+                <span class="network-chip">OP</span>
+                <span class="network-chip">Arbitrum</span>
+                <span class="network-chip">Nexus</span>
+                <span class="network-chip">Monad</span>
+                <span class="network-chip">Arc</span>
+              </div>
+            </div>
+            <div class="addr-box">
+              <code>0x970E895cf77dB3d130A76CDc5a4c92DFf19c24Ea</code>
+              <button class="copy-btn" type="button" data-copy="0x970E895cf77dB3d130A76CDc5a4c92DFf19c24Ea">复制</button>
+            </div>
+          </div>
+
+          <div class="crypto-row">
+            <div class="crypto-meta">
+              <strong>Tron (TRC-20)</strong>
+              <span>请核对 Tron 网络，避免跨链转错</span>
+            </div>
+            <div class="addr-box">
+              <code>TTuczvP4wEESXwdPj4Q8ngXi8Q57Y15VWw</code>
+              <button class="copy-btn" type="button" data-copy="TTuczvP4wEESXwdPj4Q8ngXi8Q57Y15VWw">复制</button>
+            </div>
+          </div>
+
+          <div class="crypto-row">
+            <div class="crypto-meta">
+              <strong>Solana</strong>
+              <span>Solana 主网地址</span>
+            </div>
+            <div class="addr-box">
+              <code>4bbLV2kPWWrDo43vnbm3pviRmGrtxMzpTSAD85AuXxrP</code>
+              <button class="copy-btn" type="button" data-copy="4bbLV2kPWWrDo43vnbm3pviRmGrtxMzpTSAD85AuXxrP">复制</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© <span id="year"></span> Found Next · <a href="index.html">回到首页</a> · 如有问题欢迎在 <a href="https://t.me/found_next" target="_blank" rel="noopener noreferrer">电报群</a> 联系我</p>
+    </footer>
+  </div>
+
+  <!-- 手机端底部导航栏 -->
+  <nav class="mobile-nav" aria-label="移动端底部导航">
+    <a href="index.html">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span>首页</span>
+    </a>
+    <a href="projects.html">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+      <span>项目</span>
+    </a>
+    <a href="repos.html">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+      <span>软件库</span>
+    </a>
+    <a href="community.html">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <span>社区</span>
+    </a>
+    <a href="sponsor.html" class="nav-sponsor active" aria-current="page">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      <span>赞赏</span>
+    </a>
+  </nav>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">已复制到剪贴板</div>
+</body>
+</html>
